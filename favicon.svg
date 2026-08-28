@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Ape Wif Hat</title>
+  <circle cx="32" cy="32" r="32" fill="#FBF3EA"/>
+
+  <!-- ears -->
+  <circle cx="13" cy="38" r="7.5" fill="#2A1E18"/>
+  <circle cx="51" cy="38" r="7.5" fill="#2A1E18"/>
+  <circle cx="13" cy="38" r="3.6" fill="#C98D6E"/>
+  <circle cx="51" cy="38" r="3.6" fill="#C98D6E"/>
+
+  <!-- head -->
+  <ellipse cx="32" cy="38" rx="18" ry="17" fill="#2A1E18"/>
+  <ellipse cx="32" cy="40" rx="14" ry="13.5" fill="#C98D6E"/>
+
+  <!-- eyes -->
+  <circle cx="26" cy="37" r="2.7" fill="#2A1E18"/>
+  <circle cx="38" cy="37" r="2.7" fill="#2A1E18"/>
+
+  <!-- muzzle -->
+  <ellipse cx="32" cy="47" rx="8.5" ry="6" fill="#B87A5D" opacity=".55"/>
+  <path d="M27 49.5c1.7 1.6 8.3 1.6 10 0" fill="none" stroke="#2A1E18" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- knitted hat -->
+  <path d="M11.5 27C11.5 9.5 52.5 9.5 52.5 27Z" fill="#E08A6E"/>
+  <g stroke="#C9694C" stroke-width="1.6" stroke-linecap="round" opacity=".75">
+    <path d="M20 14.6V26"/>
+    <path d="M26 11.9V26"/>
+    <path d="M32 11V26"/>
+    <path d="M38 11.9V26"/>
+    <path d="M44 14.6V26"/>
+  </g>
+  <rect x="7.5" y="24.5" width="49" height="9" rx="4.5" fill="#D97D63"/>
+  <g stroke="#B95E43" stroke-width="1.5" stroke-linecap="round" opacity=".6">
+    <path d="M16 26.5v5"/><path d="M24 26.5v5"/><path d="M32 26.5v5"/><path d="M40 26.5v5"/><path d="M48 26.5v5"/>
+  </g>
+</svg>
